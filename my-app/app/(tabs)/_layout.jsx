@@ -2,11 +2,23 @@ import { View, Text } from 'react-native'
 import React from 'react'
 import { Tabs } from 'expo-router'
 import Icon from 'react-native-vector-icons/FontAwesome';
+import { Background } from '@react-navigation/elements';
 
 
 const _layout = () => {
   return (
-    <Tabs>
+    <Tabs 
+    screenOptions={{tabBarStyle: {
+        backgroundColor: "#0f0D23",
+        borderRadius: 50,
+        height: 60,
+        marginBottom: 4,
+        overflow: 'hidden',
+        marginHorizontal: 7,
+        position: 'absolute',
+        borderWidth: 1,
+        borderColor: "#0f0D23"
+    }}}>
         <Tabs.Screen
         name='index'
         options={{headerShown: false,
